@@ -69,3 +69,4 @@ The red channel holds horizontal offset, green holds vertical, and blue can be r
 Redgiant Vfx Chromatic Displacement is a product of Red Giant and is referenced here for identification. All trademarks belong to their respective owners. Feature availability may vary by plugin version and host application.
 
 <!-- m:eaf8c31873 -->
+
